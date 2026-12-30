@@ -1,6 +1,6 @@
 # php_wex
 
-Version: 1.1.0
+Version: 1.1.1
 
 PHP port of the wex Python CLI, executed as a subprocess
 
